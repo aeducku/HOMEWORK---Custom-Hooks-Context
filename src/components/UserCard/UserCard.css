@@ -1,0 +1,19 @@
+.user-card {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  align-items: center;
+}
+
+.user-card__img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.user-card__info {
+  display: flex;
+  flex-direction: column;
+}
